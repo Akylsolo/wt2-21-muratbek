@@ -95,11 +95,3 @@ curl "http://localhost:3000/api/calculate?hourlyRate=5000&startTime=08:00&endTim
 ## Decisions
 
 The project uses ES modules (`"type": "module"`) consistently across all source and test files so built-in Node.js modules such as `node:http`, `node:fs/promises`, `node:crypto`, and `node:test` work cleanly without transpilation. Request routing uses a `Map` keyed by `"METHOD /path"` instead of a long `if/else` chain, which centralizes `404 Not Found` and `405 Method Not Allowed` (with the `Allow` header) handling in one place. All business logic in `lib/calculator.js` is isolated as a pure function operating on exact minute counts and rounding only final output values, preventing floating-point drift across fractional hours. File persistence in `lib/storage.js` relies strictly on `fs/promises` serialized through an in-memory promise queue so concurrent requests cannot overwrite or corrupt `data/history.json`.
-
-## Screenshots
-
-Add screenshots before final LMS submission:
-- Form page (`GET /`)
-- Result page (`POST /calculate`)
-- Validation error page (`400` on `POST /calculate`)
-- Postman / curl output for `GET /api/calculate`
