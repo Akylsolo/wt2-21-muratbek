@@ -1,0 +1,123 @@
+[
+  {
+    "id": "a1000000-0000-4000-8000-000000000021",
+    "input": {
+      "hourlyRate": 5000,
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "memberType": "member",
+      "equipment": "projector"
+    },
+    "result": {
+      "hours": 3,
+      "peakHours": 2,
+      "offPeakHours": 1,
+      "baseRoomCost": 15000,
+      "peakSurcharge": 2000,
+      "discountRate": 0.2,
+      "discountAmount": 3400,
+      "equipmentFee": 1000,
+      "total": 14600,
+      "category": "mixed",
+      "categoryLabel": "Mixed Peak"
+    },
+    "createdAt": "2026-09-01T09:00:00.000Z",
+    "seededBy": "Muratbek Akyl, SE 2523"
+  },
+  {
+    "id": "f089d8f2-4f37-4375-b696-565423f0e45d",
+    "input": {
+      "hourlyRate": 5000,
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "memberType": "member",
+      "equipment": "none"
+    },
+    "result": {
+      "hours": 3,
+      "peakHours": 3,
+      "offPeakHours": 0,
+      "baseRoomCost": 15000,
+      "peakSurcharge": 3000,
+      "discountRate": 0.2,
+      "discountAmount": 3600,
+      "equipmentFee": 0,
+      "total": 14400,
+      "category": "peak",
+      "categoryLabel": "Peak"
+    },
+    "createdAt": "2026-12-14T13:22:55.697Z"
+  },
+  {
+    "id": "08d3bc54-d3d8-452c-83b4-066650ead025",
+    "input": {
+      "hourlyRate": 5000,
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "memberType": "member",
+      "equipment": "projector"
+    },
+    "result": {
+      "hours": 3,
+      "peakHours": 2,
+      "offPeakHours": 1,
+      "baseRoomCost": 15000,
+      "peakSurcharge": 2000,
+      "discountRate": 0.2,
+      "discountAmount": 3400,
+      "equipmentFee": 1000,
+      "total": 14600,
+      "category": "mixed",
+      "categoryLabel": "Mixed Peak"
+    },
+    "createdAt": "2026-12-14T13:26:35.254Z"
+  },
+  {
+    "id": "1e8bbf7c-4b1f-493a-9c37-8dc9c35b68ee",
+    "input": {
+      "hourlyRate": 5000,
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "memberType": "member",
+      "equipment": "none"
+    },
+    "result": {
+      "hours": 3,
+      "peakHours": 3,
+      "offPeakHours": 0,
+      "baseRoomCost": 15000,
+      "peakSurcharge": 3000,
+      "discountRate": 0.2,
+      "discountAmount": 3600,
+      "equipmentFee": 0,
+      "total": 14400,
+      "category": "peak",
+      "categoryLabel": "Peak"
+    },
+    "createdAt": "2026-12-14T13:27:07.585Z"
+  },
+  {
+    "id": "01536c98-57fe-4861-a245-b44216e32dce",
+    "input": {
+      "hourlyRate": 123000,
+      "startTime": "09:00",
+      "endTime": "15:00",
+      "memberType": "guest",
+      "equipment": "projector"
+    },
+    "result": {
+      "hours": 6,
+      "peakHours": 6,
+      "offPeakHours": 0,
+      "baseRoomCost": 738000,
+      "peakSurcharge": 147600,
+      "discountRate": 0,
+      "discountAmount": 0,
+      "equipmentFee": 1000,
+      "total": 886600,
+      "category": "peak",
+      "categoryLabel": "Peak"
+    },
+    "createdAt": "2026-12-14T13:27:42.409Z"
+  }
+]
