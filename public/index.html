@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coworking Booking Cost Calculator — Variant 21</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1 class="brand-title">Coworking &amp; Meeting Rooms</h1>
+        <p class="brand-subtitle">Variant 21 · Booking Cost Calculator</p>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/">Calculator</a>
+        <a href="/about">About</a>
+        <a href="/api/history">History JSON</a>
+        <a href="/api/history.csv">Export CSV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Calculate Room Booking Cost</h2>
+      <form method="POST" action="/calculate" class="form-grid">
+        <div class="form-group">
+          <label for="hourlyRate">Hourly Rate (KZT)</label>
+          <input
+            id="hourlyRate"
+            name="hourlyRate"
+            type="number"
+            min="100"
+            max="1000000"
+            step="0.01"
+            value="5000"
+            required
+          >
+          <span class="hint">Allowed range: 100 – 1,000,000 KZT</span>
+        </div>
+
+        <div class="form-group">
+          <label for="memberType">Member Type</label>
+          <select id="memberType" name="memberType" required>
+            <option value="guest">Guest (0% discount)</option>
+            <option value="member" selected>Member (-20% discount)</option>
+            <option value="resident">Resident (-40% discount)</option>
+          </select>
+          <span class="hint">Discount applies to room rate</span>
+        </div>
+
+        <div class="form-group">
+          <label for="startTime">Start Time</label>
+          <input
+            id="startTime"
+            name="startTime"
+            type="time"
+            value="09:00"
+            required
+          >
+          <span class="hint">24-hour format (00:00–23:59)</span>
+        </div>
+
+        <div class="form-group">
+          <label for="endTime">End Time</label>
+          <input
+            id="endTime"
+            name="endTime"
+            type="time"
+            value="12:00"
+            required
+          >
+          <span class="hint">Minimum booking duration is 1 hour</span>
+        </div>
+
+        <div class="form-group form-group-full">
+          <label for="equipment">Equipment</label>
+          <select id="equipment" name="equipment" required>
+            <option value="none" selected>None (+0 KZT)</option>
+            <option value="projector">Projector (+1,000 KZT)</option>
+          </select>
+        </div>
+
+        <div class="form-group-full">
+          <button type="submit" class="btn btn-primary">Calculate Cost</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Pricing Rules</h2>
+      <ul class="rules-list">
+        <li><strong>Peak hours (09:00–18:00):</strong> ×1.2 multiplier on hours inside this window.</li>
+        <li><strong>Minimum booking:</strong> 1 hour (60 minutes).</li>
+        <li><strong>Member discounts:</strong> Guest 0%, Member −20%, Resident −40%.</li>
+        <li><strong>Equipment:</strong> Projector adds a flat +1,000 KZT fee.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      Muratbek Akyl · Group SE 2523 · Variant 21: Coworking and Meeting Rooms
+    </div>
+  </footer>
+</body>
+</html>
